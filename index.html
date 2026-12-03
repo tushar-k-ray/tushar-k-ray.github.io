@@ -5,22 +5,34 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio of Tushar Kanti Ray, Computer Science and Engineering student.">
   <title>Tushar Kanti Ray | Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
   <script src="script.js" defer></script>
 </head>
 <body>
   <header>
     <nav class="wrap nav" aria-label="Primary">
       <a class="logo" href="#home">tkr<span>.</span></a>
-      <button id="menu" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="links">☰</button>
-      <div id="links">
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact ↗</a>
+      <div class="nav-actions">
+        <div id="links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact ↗</a>
+        </div>
+        <button id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">☾</button>
+        <button id="menu" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="links">☰</button>
       </div>
     </nav>
   </header>

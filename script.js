@@ -4,7 +4,7 @@ const themeToggle = document.querySelector('#theme-toggle');
 const year = document.querySelector('#year');
 
 function applyTheme(theme) {
-  document.documentElement.dataset.theme = theme;
+  document.documentElement.setAttribute('data-theme', theme);
   if (!themeToggle) return;
   const isDark = theme === 'dark';
   themeToggle.textContent = isDark ? '☀' : '☾';
@@ -16,14 +16,17 @@ function applyTheme(theme) {
 }
 
 if (themeToggle) {
-  const initialTheme = document.documentElement.dataset.theme || 'light';
+  const initialTheme =
+    document.documentElement.getAttribute('data-theme') || 'light';
   applyTheme(initialTheme);
 
   themeToggle.addEventListener('click', () => {
-    const nextTheme =
-      document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    localStorage.setItem('theme', nextTheme);
+    const currentTheme = document.documentElement.getAttribute('data-theme');
+    const nextTheme = currentTheme === 'dark' ? 'light' : 'dark';
     applyTheme(nextTheme);
+    try {
+      localStorage.setItem('theme', nextTheme);
+    } catch (e) {}
   });
 }
 

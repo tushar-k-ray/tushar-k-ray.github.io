@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Tushar Kanti Ray, Computer Science and Engineering student.">
-  <title>Tushar Kanti Ray | Portfolio</title>
+  <meta name="description" content="Portfolio of Tushar Kanti Ray — Computer Science and Engineering student building systems software in C, Linux tools, and Python applications.">
+  <title>Tushar Kanti Ray | Systems &amp; Software Portfolio</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,6 +34,7 @@
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
+          <button class="nav-resume-btn" type="button" data-open-resume>Resume</button>
           <a href="#contact">Contact ↗</a>
         </div>
         <button id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle theme">☾</button>
@@ -45,23 +46,26 @@
   <main>
     <section class="hero wrap" id="home">
       <div>
-        <p class="eyebrow">COMPUTER SCIENCE STUDENT</p>
-        <h1>Hi, I'm Tushar.<br><em>I build things</em><br>with code.</h1>
-        <p class="intro">I'm a B.Tech Computer Science and Engineering student at Assam University, interested in systems programming, Linux and understanding how software works.</p>
-        <a class="button" href="#projects">Explore my work ↓</a>
-        <a class="plain" href="mailto:tusharray01@gmail.com">Get in touch ↗</a>
+        <p class="status-pill"><span class="status-dot" aria-hidden="true"></span>B.TECH CSE · SYSTEMS &amp; LINUX</p>
+        <h1>Hi, I'm Tushar.<br><em>I build things</em><br>from first principles.</h1>
+        <p class="intro">I'm a B.Tech Computer Science and Engineering student at Assam University focused on systems programming in C, POSIX internals, Linux, and building reliable software from the ground up.</p>
+        <div class="hero-cta">
+          <a class="button" href="#projects">Explore my work ↓</a>
+          <button class="button-outline" type="button" data-open-resume>View Resume</button>
+          <a class="plain" href="mailto:tusharray01@gmail.com">Get in touch ↗</a>
+        </div>
       </div>
       <div class="terminal">
-        <div class="termhead">~/about-me <span aria-hidden="true">● ● ●</span></div>
+        <div class="termhead">~/Project <span aria-hidden="true">● ● ●</span></div>
         <pre><b>const</b> developer = {
   name: <i>'Tushar Kanti Ray'</i>,
-  degree: <i>'B.Tech CSE'</i>,
-  university: <i>'Assam University'</i>,
-  interests: [
-    <i>'C programming'</i>,
-    <i>'Linux'</i>,
-    <i>'Problem solving'</i>
-  ]
+  degree: <i>'B.Tech CSE @ Assam University'</i>,
+  focus: [
+    <i>'C11 &amp; POSIX Systems'</i>,
+    <i>'Data Structures &amp; Memory'</i>,
+    <i>'Python &amp; Linux Tooling'</i>
+  ],
+  recent: <i>'ush (Unix Shell in C)'</i>
 };</pre>
         <small>// always learning, always building.</small>
       </div>
@@ -71,13 +75,16 @@
       <p class="eyebrow">01 / ABOUT</p>
       <h2>A little about <em>me.</em></h2>
       <div class="two">
-        <h3>Learning by building<br>and experimenting.</h3>
+        <h3>Learning by building<br>under the hood.</h3>
         <div>
-          <p>I'm a Computer Science student interested in programming fundamentals, data structures, Linux and systems-level concepts. I enjoy working with C and Python, exploring how things work under the hood, and steadily improving my development skills.</p>
-          <p>I'm pursuing a B.Tech in Computer Science and Engineering at Assam University, Silchar.</p>
+          <p>I'm a Computer Science student passionate about systems-level programming, data structures, and understanding how software interacts with the operating system. I enjoy writing clean, memory-safe C11 code, building CLI and GUI tools in Python, and working in Linux environments.</p>
+          <p>I'm currently pursuing a B.Tech in Computer Science and Engineering at Assam University, Silchar.</p>
           <div class="education">
-            <b>B.Tech, Computer Science &amp; Engineering</b>
-            <small>Assam University, Silchar · Expected 2028</small>
+            <div class="edu-main">
+              <b>B.Tech, Computer Science &amp; Engineering</b>
+              <small>Assam University, Silchar · Expected 2028</small>
+            </div>
+            <button class="edu-resume-link" type="button" data-open-resume>Full academic &amp; project resume ↗</button>
           </div>
         </div>
       </div>
@@ -91,63 +98,150 @@
           <article>
             <small>01</small>
             <h3>Languages</h3>
-            <p>C · Python · JavaScript</p>
+            <p>C (C11) · Python · JavaScript · Shell</p>
           </article>
           <article>
             <small>02</small>
-            <h3>Core concepts</h3>
-            <p>Data Structures · Algorithms · OOP · File Handling</p>
+            <h3>Systems &amp; Core CS</h3>
+            <p>POSIX Internals · Data Structures · Dynamic Memory · OOP</p>
           </article>
           <article>
             <small>03</small>
-            <h3>Web</h3>
-            <p>HTML · CSS · JavaScript</p>
+            <h3>Web &amp; UI</h3>
+            <p>HTML5 · CSS3 · PyQt5 · LaTeX</p>
           </article>
           <article>
             <small>04</small>
-            <h3>Tools</h3>
-            <p>Linux · Git · GitHub · Shell scripting</p>
+            <h3>Tools &amp; Platforms</h3>
+            <p>Linux · Git &amp; GitHub · GNU Make · ASan / UBSan</p>
           </article>
         </div>
       </div>
     </section>
 
     <section class="wrap section" id="projects">
-      <p class="eyebrow">03 / SELECTED WORK</p>
-      <h2>Things I've <em>worked on.</em></h2>
-
-      <div class="project">
-        <small>01</small>
+      <div class="projects-head">
         <div>
-          <p class="project-meta">C PROGRAMMING · LEARNING PROJECT</p>
-          <h3>Data Structures Implementations in C</h3>
-          <p>Implementations of linked lists, stacks, queues and binary trees, with practice in pointers, dynamic memory allocation and fundamental operations.</p>
-          <div class="tags"><span>C</span><span>Pointers</span><span>DSA</span><span>Dynamic memory</span></div>
+          <p class="eyebrow">03 / WORKSPACE ARCHIVE</p>
+          <h2>Projects I've <em>built.</em></h2>
         </div>
-        <a href="https://github.com/tushar-k-ray" target="_blank" rel="noreferrer" aria-label="View Data Structures Implementations in C on GitHub">↗</a>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All <span class="filter-count">6</span></button>
+          <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false">Systems &amp; C <span class="filter-count">2</span></button>
+          <button class="filter-btn" type="button" data-filter="python" aria-pressed="false">Python <span class="filter-count">1</span></button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web &amp; Open Source <span class="filter-count">3</span></button>
+        </div>
       </div>
 
-      <div class="project">
-        <small>02</small>
-        <div>
-          <p class="project-meta">PYTHON · 21 STANDALONE SCRIPTS</p>
-          <h3>Python Project Portfolio</h3>
-          <p>A collection of Python programs covering fundamentals, CLI tools, small games, PyQt5 GUI applications and API usage.</p>
-          <div class="tags"><span>Python</span><span>PyQt5</span><span>Pygame</span><span>REST API</span></div>
-        </div>
-        <a href="https://codeberg.org/tushar-k-ray/python_project_broCode" target="_blank" rel="noreferrer" aria-label="View Python Project Portfolio repository on Codeberg">↗</a>
-      </div>
+      <div class="project-list">
+        <article class="project" data-category="systems">
+          <small>01</small>
+          <div class="project-body">
+            <div class="project-top">
+              <p class="project-meta">SYSTEMS PROGRAMMING · C11</p>
+              <span class="project-highlight">POSIX Job Control &amp; Arena Allocator</span>
+            </div>
+            <h3>ush — Unix Shell in C</h3>
+            <p>A modular, POSIX-style interactive Unix shell written in pure C11 with zero external dependencies. Supports multi-stage pipelines, generalized FD redirections, quoting, variable expansion, globbing, process groups (<code>setpgid</code> / <code>tcsetpgrp</code>), async-safe <code>SIGCHLD</code> reaping, and a per-command arena allocator.</p>
+            <div class="tags">
+              <span>C11</span><span>POSIX</span><span>Pipelines &amp; FDs</span><span>Job Control</span><span>Arena Allocator</span><span>ASan/UBSan</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="icon-link" href="https://github.com/tushar-k-ray/unix-shell" target="_blank" rel="noreferrer" aria-label="View ush Unix Shell on GitHub" title="GitHub Repository">↗</a>
+          </div>
+        </article>
 
-      <div class="project">
-        <small>03</small>
-        <div>
-          <p class="project-meta">WEB DEVELOPMENT · PERSONAL PROJECT</p>
-          <h3>Personal Portfolio Website</h3>
-          <p>A responsive website to introduce myself, highlight my technical skills and share selected projects and contact links.</p>
-          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-          <small class="project-note">This website</small>
-        </div>
-        <span aria-hidden="true">✳</span>
+        <article class="project" data-category="systems">
+          <small>02</small>
+          <div class="project-body">
+            <div class="project-top">
+              <p class="project-meta">DATA STRUCTURES · C11</p>
+              <span class="project-highlight">133/133 ASan-Clean Unit Tests</span>
+            </div>
+            <h3>Core Data Structures &amp; Memory Management in C</h3>
+            <p>Production-style C11 implementations of singly and doubly linked lists, stacks, queues, and binary search trees. Features pointer-to-pointer (<code>**</code>) safe destructors, defensive status-code error handling, Floyd's cycle detection, level-order BFS, and an interactive terminal demo.</p>
+            <div class="tags">
+              <span>C11</span><span>Pointers</span><span>DSA</span><span>Dynamic Memory</span><span>GNU Make</span><span>ASan/UBSan</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="icon-link" href="https://github.com/tushar-k-ray/c-data-structures" target="_blank" rel="noreferrer" aria-label="View Core Data Structures in C on GitHub" title="GitHub Repository">↗</a>
+          </div>
+        </article>
+
+        <article class="project" data-category="python">
+          <small>03</small>
+          <div class="project-body">
+            <div class="project-top">
+              <p class="project-meta">PYTHON · CLI, GUI &amp; ALGORITHMS</p>
+              <span class="project-highlight">21 Standalone Projects</span>
+            </div>
+            <h3>Python Project Portfolio</h3>
+            <p>A comprehensive collection of 21 standalone Python programs spanning terminal CLI utilities, a Luhn credit card validator, substitution cipher, ASCII-art games, PyQt5 desktop GUI apps (digital clock, stopwatch, OpenWeatherMap client), and a <code>pygame</code> alarm clock.</p>
+            <div class="tags">
+              <span>Python</span><span>PyQt5</span><span>pygame</span><span>REST API</span><span>Luhn Algorithm</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="pill-link" href="https://github.com/tushar-k-ray/python-project-portfolio" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a class="pill-link" href="https://codeberg.org/tushar-k-ray/python_project_broCode" target="_blank" rel="noreferrer">Codeberg ↗</a>
+          </div>
+        </article>
+
+        <article class="project" data-category="web">
+          <small>04</small>
+          <div class="project-body">
+            <div class="project-top">
+              <p class="project-meta">WEB DEVELOPMENT · PERSONAL SITE</p>
+              <span class="project-highlight">This Website</span>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>A responsive, accessible portfolio designed and built with semantic HTML, CSS custom properties (light and dark themes), and vanilla JavaScript. Features category-filtered project browsing, clipboard integration, and a print-ready resume view.</p>
+            <div class="tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span><span>A11y</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="icon-link" href="https://github.com/tushar-k-ray/tushar-k-ray.github.io" target="_blank" rel="noreferrer" aria-label="View Portfolio source on GitHub" title="GitHub Repository">↗</a>
+          </div>
+        </article>
+
+        <article class="project" data-category="web">
+          <small>05</small>
+          <div class="project-body">
+            <div class="project-top">
+              <p class="project-meta">OPEN SOURCE · GIT WORKFLOW</p>
+              <span class="project-highlight">Community Contribution</span>
+            </div>
+            <h3>First Contributions</h3>
+            <p>Open-source contribution workflow repository practicing Git branching, upstream syncing, and pull request conventions on the <code>add-tushar-k-ray</code> branch.</p>
+            <div class="tags">
+              <span>Git</span><span>GitHub</span><span>Open Source</span><span>Pull Requests</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="icon-link" href="https://github.com/tushar-k-ray/first-contributions" target="_blank" rel="noreferrer" aria-label="View First Contributions fork on GitHub" title="GitHub Repository">↗</a>
+          </div>
+        </article>
+
+        <article class="project" data-category="web">
+          <small>06</small>
+          <div class="project-body">
+            <div class="project-top">
+              <p class="project-meta">DOCUMENTATION · TYPESETTING</p>
+              <span class="project-highlight">Interactive Print View</span>
+            </div>
+            <h3>LaTeX Resume</h3>
+            <p>A single-page academic and engineering resume authored in LaTeX (<code>Tushar_Kanti_Ray_Resume.tex</code>) with custom layout macros, hyperlinked project headings, and clean typographic hierarchy.</p>
+            <div class="tags">
+              <span>LaTeX</span><span>Typography</span><span>Print CSS</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <button class="pill-link" type="button" data-open-resume>View / Print ↗</button>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -155,12 +249,17 @@
       <div class="wrap">
         <p class="eyebrow">04 / CONTACT</p>
         <h2>Have something<br>in <em>mind?</em></h2>
-        <p>I'm interested in learning, building and connecting with people in tech.</p>
-        <a class="mail" href="mailto:tusharray01@gmail.com">tusharray01@gmail.com ↗</a>
+        <p>I'm always open to learning, collaborating on systems or open-source projects, and connecting with people in tech.</p>
+        <div class="contact-mail-row">
+          <a class="mail" href="mailto:tusharray01@gmail.com">tusharray01@gmail.com ↗</a>
+          <button id="copy-email" class="copy-btn" type="button" data-email="tusharray01@gmail.com">Copy email</button>
+          <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+        </div>
         <div class="social">
           <a href="https://www.linkedin.com/in/tushar-kanti-ray-361210335/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href="https://github.com/tushar-k-ray" target="_blank" rel="noreferrer">GitHub ↗</a>
           <a href="https://codeberg.org/tushar-k-ray" target="_blank" rel="noreferrer">Codeberg ↗</a>
+          <button class="social-btn" type="button" data-open-resume>Resume ↗</button>
         </div>
       </div>
     </section>
@@ -173,5 +272,131 @@
       <a href="#home">Back to top ↑</a>
     </div>
   </footer>
+
+  <dialog id="resume-modal" class="resume-modal" aria-labelledby="resume-modal-title">
+    <div class="resume-modal-bar no-print">
+      <span id="resume-modal-title" class="resume-modal-label">Tushar_Kanti_Ray_Resume.tex — Preview</span>
+      <div class="resume-modal-actions">
+        <button id="print-resume" class="button" type="button">Print / Save PDF</button>
+        <button id="close-resume" class="button-outline" type="button" aria-label="Close resume preview">Close ×</button>
+      </div>
+    </div>
+
+    <article class="resume-sheet">
+      <header class="resume-header">
+        <h1>Tushar Kanti Ray</h1>
+        <p class="resume-links-line">
+          <a href="mailto:tusharray01@gmail.com">tusharray01@gmail.com</a>
+          <span>|</span>
+          <a href="https://www.linkedin.com/in/tushar-kanti-ray-361210335/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <span>|</span>
+          <a href="https://github.com/tushar-k-ray" target="_blank" rel="noreferrer">GitHub</a>
+          <span>|</span>
+          <a href="https://codeberg.org/tushar-k-ray" target="_blank" rel="noreferrer">Codeberg</a>
+          <span>|</span>
+          <a href="https://tushar-k-ray.github.io/" target="_blank" rel="noreferrer">Portfolio</a>
+        </p>
+      </header>
+
+      <section class="resume-sec">
+        <h2>Education</h2>
+        <div class="resume-entry">
+          <div class="resume-row">
+            <strong>Assam University</strong>
+            <span>Silchar, Assam</span>
+          </div>
+          <div class="resume-row resume-sub">
+            <em>B.Tech. in Computer Science and Engineering</em>
+            <span>Expected 2028</span>
+          </div>
+        </div>
+        <div class="resume-entry">
+          <div class="resume-row">
+            <strong>Asian Public School</strong>
+            <span>North Lakhimpur, Assam</span>
+          </div>
+          <div class="resume-row resume-sub">
+            <em>Class XII — 87.8%</em>
+            <span>2023</span>
+          </div>
+        </div>
+        <div class="resume-entry">
+          <div class="resume-row">
+            <strong>Asian Public School</strong>
+            <span>North Lakhimpur, Assam</span>
+          </div>
+          <div class="resume-row resume-sub">
+            <em>Class X — 83%</em>
+            <span>2021</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="resume-sec">
+        <h2>Projects</h2>
+
+        <div class="resume-entry">
+          <div class="resume-row">
+            <strong>ush — Unix Shell in C</strong>
+            <a href="https://github.com/tushar-k-ray/unix-shell" target="_blank" rel="noreferrer">GitHub Repository</a>
+          </div>
+          <ul>
+            <li>Built a modular POSIX-style interactive Unix shell in C11 with zero external dependencies, supporting multi-stage pipelines, generalized FD redirections, quoting, variable expansion, and globbing.</li>
+            <li>Implemented POSIX job control (<code>setpgid</code>, <code>tcsetpgrp</code>, <code>SIGCHLD</code> reaping) and a per-command arena allocator for AST and token memory management, verified with ASan/UBSan tests.</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-row">
+            <strong>Core Data Structures in C</strong>
+            <a href="https://github.com/tushar-k-ray/c-data-structures" target="_blank" rel="noreferrer">GitHub Repository</a>
+          </div>
+          <ul>
+            <li>Implemented singly/doubly linked lists, stacks, queues, and binary search trees in C11 with pointer-to-pointer safe destructors and defensive status-code error handling.</li>
+            <li>Verified zero memory leaks across 133 unit test assertions using AddressSanitizer and UndefinedBehaviorSanitizer, plus an interactive terminal demo.</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-row">
+            <strong>Python Project Portfolio</strong>
+            <span>
+              <a href="https://github.com/tushar-k-ray/python-project-portfolio" target="_blank" rel="noreferrer">GitHub</a> |
+              <a href="https://codeberg.org/tushar-k-ray/python_project_broCode" target="_blank" rel="noreferrer">Codeberg</a>
+            </span>
+          </div>
+          <ul>
+            <li>Built a collection of 21 standalone Python projects, including CLI utilities, Luhn checksum validator, substitution cipher, PyQt5 GUI apps, and a pygame alarm clock.</li>
+          </ul>
+        </div>
+
+        <div class="resume-entry">
+          <div class="resume-row">
+            <strong>Personal Portfolio Website</strong>
+            <span>
+              <a href="https://tushar-k-ray.github.io/" target="_blank" rel="noreferrer">Live Website</a> |
+              <a href="https://github.com/tushar-k-ray/tushar-k-ray.github.io" target="_blank" rel="noreferrer">GitHub</a>
+            </span>
+          </div>
+          <ul>
+            <li>Designed and deployed a responsive personal portfolio using HTML, CSS, and JavaScript with light/dark theming, project filtering, and a printable resume view.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="resume-sec">
+        <h2>Technical Skills</h2>
+        <p class="resume-skills"><strong>Programming Languages:</strong> C (C11), Python, JavaScript</p>
+        <p class="resume-skills"><strong>Web &amp; Document Technologies:</strong> HTML, CSS, LaTeX, PyQt5</p>
+        <p class="resume-skills"><strong>Core Computer Science:</strong> Data Structures and Algorithms, Systems Programming, POSIX Internals, OOP</p>
+        <p class="resume-skills"><strong>Tools and Platforms:</strong> Linux, Git, GitHub, GNU Make, ASan/UBSan, Shell Scripting</p>
+      </section>
+
+      <section class="resume-sec">
+        <h2>Additional Information</h2>
+        <p class="resume-skills">Interested in Linux, systems programming, software development, and open-source technologies.</p>
+      </section>
+    </article>
+  </dialog>
 </body>
 </html>

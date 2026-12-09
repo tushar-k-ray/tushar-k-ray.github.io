@@ -22,7 +22,7 @@ A clean, responsive, and minimalist developer portfolio website for **Tushar Kan
   - **About:** Background, learning journey, and education status.
   - **Skills / Toolkit:** Core languages, algorithms, web technologies, and developer tooling.
   - **Projects:** Featured work with direct links, technology tags, and repository references.
-  - **Contact:** One-click email and direct links to GitHub, Codeberg, and LinkedIn.
+  - **Contact:** One-click email and direct links to GitHub and LinkedIn.
 
 ---
 
@@ -119,7 +119,6 @@ To personalize this portfolio for yourself:
 - **Email:** [tusharray01@gmail.com](mailto:tusharray01@gmail.com)
 - **GitHub:** [@tushar-k-ray](https://github.com/tushar-k-ray)
 - **LinkedIn:** [Tushar Kanti Ray](https://www.linkedin.com/in/tushar-kanti-ray-361210335/)
-- **Codeberg:** [@tushar-k-ray](https://codeberg.org/tushar-k-ray)
 
 ---
 

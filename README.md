@@ -41,7 +41,9 @@ A clean, responsive, and minimalist developer portfolio website for **Tushar Kan
 tushar-portfolio/
 ├── index.html        # Main HTML structure and semantic markup
 ├── style.css         # Custom styling, responsive layouts, and typography
-├── script.js         # Mobile navigation toggle and dynamic utilities
+├── script.js         # Mobile navigation toggle, project filter, and resume modal
+├── favicon.svg       # Site favicon
+├── LICENSE           # MIT License
 └── README.md         # Project documentation and setup guide
 ```
 

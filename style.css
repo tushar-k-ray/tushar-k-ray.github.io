@@ -722,6 +722,7 @@ dialog.resume-modal::backdrop {
   top: 0;
   z-index: 2;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
@@ -737,6 +738,8 @@ dialog.resume-modal::backdrop {
 
 .resume-modal-actions {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
 }
 

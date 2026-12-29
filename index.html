@@ -327,9 +327,10 @@
 
   <dialog id="resume-modal" class="resume-modal" aria-labelledby="resume-modal-title">
     <div class="resume-modal-bar no-print">
-      <span id="resume-modal-title" class="resume-modal-label">Tushar_Kanti_Ray_Resume.tex — Preview</span>
+      <span id="resume-modal-title" class="resume-modal-label">Resume preview</span>
       <div class="resume-modal-actions">
-        <button id="print-resume" class="button" type="button">Print / Save PDF</button>
+        <a class="button" href="resume/Tushar_Kanti_Ray_Resume.pdf" download>Download PDF</a>
+        <button id="print-resume" class="button-outline" type="button">Print</button>
         <button id="close-resume" class="button-outline" type="button" aria-label="Close resume preview">Close ×</button>
       </div>
     </div>
@@ -391,8 +392,8 @@
             <a href="https://github.com/tushar-k-ray/sysmon" target="_blank" rel="noreferrer">GitHub Repository</a>
           </div>
           <ul>
-            <li>Built a <code>btop</code>-inspired Linux system, process, and socket monitor TUI in Go using Bubble Tea and Lip Gloss, reading directly from <code>/proc</code> and <code>/proc/net</code> without external CLI shelling.</li>
-            <li>Implemented per-core CPU sparklines, sortable/filterable process exploration with <code>SIGTERM</code> controls, and IPv4/IPv6 socket-to-PID mapping via <code>/proc/&lt;pid&gt;/fd</code> inodes.</li>
+            <li>Built a Go terminal dashboard with Bubble Tea and Lip Gloss that reads Linux <code>/proc</code> directly to display per-core CPU bars, an aggregate CPU sparkline, memory usage, and network throughput.</li>
+            <li>Mapped IPv4 and IPv6 sockets to process IDs by matching socket inodes to process file descriptors. Added process sorting, filtering, and a confirmation prompt before sending <code>SIGTERM</code>.</li>
           </ul>
         </div>
 
@@ -402,18 +403,8 @@
             <a href="https://github.com/tushar-k-ray/http-server" target="_blank" rel="noreferrer">GitHub Repository</a>
           </div>
           <ul>
-            <li>Built an event-driven HTTP/1.1 server in C11 using Linux <code>epoll</code> (<code>EPOLLET | EPOLLONESHOT</code>), a bounded POSIX thread pool, and zero-copy <code>sendfile(2)</code> static file serving.</li>
-            <li>Implemented incremental request parsing, <code>Keep-Alive</code> connection pooling with atomic idle eviction, <code>realpath(3)</code> path-traversal protection, and ASan/UBSan-verified unit and integration tests.</li>
-          </ul>
-        </div>
-
-        <div class="resume-entry">
-          <div class="resume-row">
-            <strong>URL Shortener (Go &amp; SQLite)</strong>
-            <a href="https://github.com/tushar-k-ray/url-shortener" target="_blank" rel="noreferrer">GitHub Repository</a>
-          </div>
-          <ul>
-            <li>Built a self-contained URL shortener web app and REST API in Go (<code>net/http</code>, <code>html/template</code>) with SQLite persistence, custom aliases, atomic click tracking, and HTTP/store unit tests.</li>
+            <li>Built a concurrent C11 HTTP server using edge-triggered, one-shot Linux <code>epoll</code> and a bounded POSIX worker pool. Served static files with <code>sendfile</code>.</li>
+            <li>Implemented incremental parsing for fragmented HTTP requests and persistent connections with idle timeouts. Added unit tests for buffering, parsing, and routing.</li>
           </ul>
         </div>
 
@@ -423,42 +414,19 @@
             <a href="https://github.com/tushar-k-ray/unix-shell" target="_blank" rel="noreferrer">GitHub Repository</a>
           </div>
           <ul>
-            <li>Built a modular POSIX-style interactive Unix shell in C11 with zero external dependencies, supporting multi-stage pipelines, generalized FD redirections, quoting, variable expansion, and globbing.</li>
-            <li>Implemented POSIX job control (<code>setpgid</code>, <code>tcsetpgrp</code>, <code>SIGCHLD</code> reaping) and a per-command arena allocator for AST and token memory management, verified with ASan/UBSan tests.</li>
+            <li>Built a POSIX-style shell in C11 with multi-stage pipelines, file descriptor redirection, quoting, variable expansion, and globbing. Managed token and syntax tree memory with a per-command arena.</li>
+            <li>Implemented job control with process groups and terminal foreground handoff. Verified suspend, <code>jobs</code>, <code>bg</code>, <code>fg</code>, and interrupt behavior in a pseudo-terminal.</li>
           </ul>
         </div>
 
         <div class="resume-entry">
           <div class="resume-row">
-            <strong>Core Data Structures in C</strong>
-            <a href="https://github.com/tushar-k-ray/c-data-structures" target="_blank" rel="noreferrer">GitHub Repository</a>
+            <strong>URL Shortener (Go &amp; SQLite)</strong>
+            <a href="https://github.com/tushar-k-ray/url-shortener" target="_blank" rel="noreferrer">GitHub Repository</a>
           </div>
           <ul>
-            <li>Implemented singly/doubly linked lists, stacks, queues, and binary search trees in C11 with pointer-to-pointer safe destructors and defensive status-code error handling.</li>
-            <li>Verified zero memory leaks across 167 unit test assertions using AddressSanitizer and UndefinedBehaviorSanitizer, plus an interactive terminal demo.</li>
-          </ul>
-        </div>
-
-        <div class="resume-entry">
-          <div class="resume-row">
-            <strong>Python Project Portfolio</strong>
-            <a href="https://github.com/tushar-k-ray/python-project-portfolio" target="_blank" rel="noreferrer">GitHub Repository</a>
-          </div>
-          <ul>
-            <li>Built a collection of 21 standalone Python projects, including CLI utilities, Luhn checksum validator, substitution cipher, PyQt5 GUI apps, and a pygame alarm clock.</li>
-          </ul>
-        </div>
-
-        <div class="resume-entry">
-          <div class="resume-row">
-            <strong>Personal Portfolio Website</strong>
-            <span>
-              <a href="https://tushar-k-ray.github.io/" target="_blank" rel="noreferrer">Live Website</a> |
-              <a href="https://github.com/tushar-k-ray/tushar-k-ray.github.io" target="_blank" rel="noreferrer">GitHub</a>
-            </span>
-          </div>
-          <ul>
-            <li>Designed and deployed a responsive personal portfolio using HTML, CSS, and JavaScript with light/dark theming, project filtering, and a printable resume view.</li>
+            <li>Built a web UI and JSON API with Go's <code>net/http</code> and <code>html/template</code>, backed by SQLite. Implemented custom aliases, redirects, and link management.</li>
+            <li>Looked up redirect targets and incremented click counts atomically in one <code>UPDATE ... RETURNING</code> statement. Tested the create, redirect, stats, and delete flow.</li>
           </ul>
         </div>
       </section>

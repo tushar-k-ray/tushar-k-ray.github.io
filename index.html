@@ -142,7 +142,7 @@
               <span class="project-highlight">/proc Telemetry &amp; Socket TUI</span>
             </div>
             <h3>sysmon — Linux System &amp; Socket Monitor TUI</h3>
-            <p>A modern, <code>btop</code>-inspired Linux system, process, and socket monitor written in Go using Bubble Tea and Lip Gloss. Reads directly from <code>/proc</code> and <code>/proc/net</code> without external CLI shelling, featuring per-core CPU sparklines, sortable process filtering with <code>SIGTERM</code> controls, and IPv4/IPv6 socket-to-PID mapping.</p>
+            <p>A Go terminal dashboard built with Bubble Tea and Lip Gloss. Reads Linux <code>/proc</code> to show per-core CPU bars, an aggregate CPU sparkline, memory usage, and network throughput. Matches IPv4 and IPv6 socket inodes to process file descriptors and supports process sorting, filtering, and confirmation before sending <code>SIGTERM</code>.</p>
             <div class="tags">
               <span>Go</span><span>Linux /proc</span><span>Bubble Tea</span><span>TUI</span><span>Sockets</span>
             </div>
@@ -160,7 +160,7 @@
               <span class="project-highlight">epoll Reactor &amp; Zero-Copy sendfile</span>
             </div>
             <h3>Concurrent HTTP/1.1 Server in C</h3>
-            <p>An event-driven HTTP/1.1 server written from scratch in C11 using Linux <code>epoll</code> (<code>EPOLLET | EPOLLONESHOT</code>), a bounded POSIX thread pool, and zero-copy <code>sendfile(2)</code> static file serving. Supports incremental parsing, <code>Keep-Alive</code> with atomic idle eviction, and <code>realpath(3)</code> path-traversal protection.</p>
+            <p>A concurrent C11 HTTP/1.1 server with edge-triggered, one-shot Linux <code>epoll</code>, a bounded POSIX worker pool, and <code>sendfile</code> for static files. Parses fragmented requests incrementally and keeps connections open between requests with idle timeouts. Includes unit tests for buffering, parsing, and routing.</p>
             <div class="tags">
               <span>C11</span><span>Linux epoll</span><span>pthreads</span><span>HTTP/1.1</span><span>ASan/UBSan</span>
             </div>
@@ -170,39 +170,39 @@
           </div>
         </article>
 
-        <article class="project" data-category="web">
-          <small>03</small>
-          <div class="project-body">
-            <div class="project-top">
-              <p class="project-meta">WEB BACKEND · GO &amp; SQLITE</p>
-              <span class="project-highlight">REST API &amp; Click Tracking</span>
-            </div>
-            <h3>URL Shortener</h3>
-            <p>A self-contained URL shortener web app and JSON API built with Go's standard library (<code>net/http</code>, <code>html/template</code>) and SQLite persistence. Supports random short codes, custom aliases, atomic click tracking, link management, and full unit/HTTP tests.</p>
-            <div class="tags">
-              <span>Go</span><span>SQLite</span><span>net/http</span><span>REST API</span><span>HTML/JS</span>
-            </div>
-          </div>
-          <div class="project-links">
-            <a class="icon-link" href="https://github.com/tushar-k-ray/url-shortener" target="_blank" rel="noreferrer" aria-label="View URL Shortener on GitHub" title="GitHub Repository">↗</a>
-          </div>
-        </article>
-
         <article class="project" data-category="systems">
-          <small>04</small>
+          <small>03</small>
           <div class="project-body">
             <div class="project-top">
               <p class="project-meta">SYSTEMS PROGRAMMING · C11</p>
               <span class="project-highlight">POSIX Job Control &amp; Arena Allocator</span>
             </div>
             <h3>ush — Unix Shell in C</h3>
-            <p>A modular, POSIX-style interactive Unix shell written in pure C11 with zero external dependencies. Supports multi-stage pipelines, generalized FD redirections, quoting, variable expansion, globbing, process groups (<code>setpgid</code> / <code>tcsetpgrp</code>), async-safe <code>SIGCHLD</code> reaping, and a per-command arena allocator.</p>
+            <p>A POSIX-style shell in C11 with multi-stage pipelines, file descriptor redirection, quoting, variable expansion, and globbing. A per-command arena holds tokens and syntax trees. Job control uses process groups and terminal foreground handoff, with suspend, <code>jobs</code>, <code>bg</code>, <code>fg</code>, and interrupt behavior verified in a pseudo-terminal.</p>
             <div class="tags">
               <span>C11</span><span>POSIX</span><span>Pipelines &amp; FDs</span><span>Job Control</span><span>Arena Allocator</span><span>ASan/UBSan</span>
             </div>
           </div>
           <div class="project-links">
             <a class="icon-link" href="https://github.com/tushar-k-ray/unix-shell" target="_blank" rel="noreferrer" aria-label="View ush Unix Shell on GitHub" title="GitHub Repository">↗</a>
+          </div>
+        </article>
+
+        <article class="project" data-category="web">
+          <small>04</small>
+          <div class="project-body">
+            <div class="project-top">
+              <p class="project-meta">WEB BACKEND · GO &amp; SQLITE</p>
+              <span class="project-highlight">JSON API &amp; Click Tracking</span>
+            </div>
+            <h3>URL Shortener (Go &amp; SQLite)</h3>
+            <p>A web UI and JSON API built with Go's <code>net/http</code> and <code>html/template</code>, with custom aliases and link management backed by SQLite. A single <code>UPDATE ... RETURNING</code> statement looks up the redirect target and increments its click count atomically. Tests cover link creation, redirects, stats, and deletion.</p>
+            <div class="tags">
+              <span>Go</span><span>SQLite</span><span>net/http</span><span>JSON API</span><span>HTML/JS</span>
+            </div>
+          </div>
+          <div class="project-links">
+            <a class="icon-link" href="https://github.com/tushar-k-ray/url-shortener" target="_blank" rel="noreferrer" aria-label="View URL Shortener on GitHub" title="GitHub Repository">↗</a>
           </div>
         </article>
 

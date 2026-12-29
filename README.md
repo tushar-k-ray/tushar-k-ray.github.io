@@ -12,6 +12,12 @@ A clean, responsive, and minimalist developer portfolio website for **Tushar Kan
 
 ---
 
+## Preview
+
+![Tushar Kanti Ray portfolio website preview](docs/preview.png)
+
+---
+
 ## 🌟 Key Features
 
 - **⚡ Zero Build Tools / Pure Vanilla:** Fast, lightweight, and loads instantly without any package managers, bundlers, or heavy frameworks.

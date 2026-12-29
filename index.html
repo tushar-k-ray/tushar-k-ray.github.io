@@ -160,7 +160,7 @@
               <span class="project-highlight">epoll Reactor &amp; Zero-Copy sendfile</span>
             </div>
             <h3>Concurrent HTTP/1.1 Server in C</h3>
-            <p>A concurrent C11 HTTP/1.1 server with edge-triggered, one-shot Linux <code>epoll</code>, a bounded POSIX worker pool, and <code>sendfile</code> for static files. Parses fragmented requests incrementally and keeps connections open between requests with idle timeouts. Includes unit tests for buffering, parsing, and routing.</p>
+            <p>A concurrent C11 HTTP/1.1 server with edge-triggered, one-shot Linux <code>epoll</code>, a bounded POSIX worker pool, and <code>sendfile</code> for static files. Parses fragmented requests incrementally and keeps connections open between requests with idle timeouts. Includes unit tests for buffering, parsing, and routing. The release build reached a median of <strong>1,997.6 requests/s</strong> across three runs with 32 clients and 8,000 keep-alive <code>/health</code> requests per run over loopback.</p>
             <div class="tags">
               <span>C11</span><span>Linux epoll</span><span>pthreads</span><span>HTTP/1.1</span><span>ASan/UBSan</span>
             </div>
@@ -405,6 +405,7 @@
           <ul>
             <li>Built a concurrent C11 HTTP server using edge-triggered, one-shot Linux <code>epoll</code> and a bounded POSIX worker pool. Served static files with <code>sendfile</code>.</li>
             <li>Implemented incremental parsing for fragmented HTTP requests and persistent connections with idle timeouts. Added unit tests for buffering, parsing, and routing.</li>
+            <li>Measured a median of 1,997.6 requests/s across three release-build runs with 32 clients and 8,000 keep-alive <code>/health</code> requests per run over loopback.</li>
           </ul>
         </div>
 

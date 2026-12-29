@@ -196,7 +196,7 @@
               <span class="project-highlight">JSON API &amp; Click Tracking</span>
             </div>
             <h3>URL Shortener (Go &amp; SQLite)</h3>
-            <p>A web UI and JSON API built with Go's <code>net/http</code> and <code>html/template</code>, with custom aliases and link management backed by SQLite. A single <code>UPDATE ... RETURNING</code> statement looks up the redirect target and increments its click count atomically. Tests cover link creation, redirects, stats, and deletion.</p>
+            <p>A web UI and JSON API built with Go's <code>net/http</code> and <code>html/template</code>, with custom aliases and link management backed by SQLite. A single <code>UPDATE ... RETURNING</code> statement looks up the redirect target and increments its click count atomically. Tests verify that 64 concurrent redirects record exactly 64 clicks and that links and counts persist after reopening SQLite. The build, <code>go vet</code>, and race-enabled tests pass in GitHub Actions.</p>
             <div class="tags">
               <span>Go</span><span>SQLite</span><span>net/http</span><span>JSON API</span><span>HTML/JS</span>
             </div>
@@ -429,7 +429,8 @@
           </div>
           <ul>
             <li>Built a web UI and JSON API with Go's <code>net/http</code> and <code>html/template</code>, backed by SQLite. Implemented custom aliases, redirects, and link management.</li>
-            <li>Looked up redirect targets and incremented click counts atomically in one <code>UPDATE ... RETURNING</code> statement. Tested the create, redirect, stats, and delete flow.</li>
+            <li>Looked up redirect targets and incremented click counts atomically in one <code>UPDATE ... RETURNING</code> statement.</li>
+            <li>Verified 64 concurrent redirects record exactly 64 clicks and that links and counts persist after reopening SQLite. The build, <code>go vet</code>, and race-enabled tests pass in GitHub Actions.</li>
           </ul>
         </div>
       </section>

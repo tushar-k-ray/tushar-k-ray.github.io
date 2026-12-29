@@ -142,9 +142,9 @@
               <span class="project-highlight">/proc Telemetry &amp; Socket TUI</span>
             </div>
             <h3>sysmon — Linux System &amp; Socket Monitor TUI</h3>
-            <p>A Go terminal dashboard built with Bubble Tea and Lip Gloss. Reads Linux <code>/proc</code> to show per-core CPU bars, an aggregate CPU sparkline, memory usage, and network throughput. Matches IPv4 and IPv6 socket inodes to process file descriptors and supports process sorting, filtering, and confirmation before sending <code>SIGTERM</code>.</p>
+            <p>A Go terminal dashboard that reads Linux <code>/proc</code> to show per-core CPU bars, an aggregate CPU sparkline, memory usage, and network throughput. Matches IPv4 and IPv6 socket inodes to process file descriptors and supports process sorting, filtering, and confirmation before sending <code>SIGTERM</code>. Migrated to Bubble Tea, Bubbles, and Lip Gloss v2. GitHub Actions runs builds, <code>go vet</code>, and race-enabled tests covering process sorting and filtering.</p>
             <div class="tags">
-              <span>Go</span><span>Linux /proc</span><span>Bubble Tea</span><span>TUI</span><span>Sockets</span>
+              <span>Go</span><span>Linux /proc</span><span>Charm v2</span><span>TUI</span><span>Sockets</span>
             </div>
           </div>
           <div class="project-links">
@@ -392,8 +392,9 @@
             <a href="https://github.com/tushar-k-ray/sysmon" target="_blank" rel="noreferrer">GitHub Repository</a>
           </div>
           <ul>
-            <li>Built a Go terminal dashboard with Bubble Tea and Lip Gloss that reads Linux <code>/proc</code> directly to display per-core CPU bars, an aggregate CPU sparkline, memory usage, and network throughput.</li>
+            <li>Built a Go terminal dashboard that reads Linux <code>/proc</code> directly to display per-core CPU bars, an aggregate CPU sparkline, memory usage, and network throughput.</li>
             <li>Mapped IPv4 and IPv6 sockets to process IDs by matching socket inodes to process file descriptors. Added process sorting, filtering, and a confirmation prompt before sending <code>SIGTERM</code>.</li>
+            <li>Migrated to Bubble Tea, Bubbles, and Lip Gloss v2. Added GitHub Actions CI for builds, <code>go vet</code>, and race-enabled tests covering process sorting and filtering.</li>
           </ul>
         </div>
 

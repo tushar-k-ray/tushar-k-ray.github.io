@@ -178,7 +178,7 @@
               <span class="project-highlight">POSIX Job Control &amp; Arena Allocator</span>
             </div>
             <h3>ush — Unix Shell in C</h3>
-            <p>A POSIX-style shell in C11 with multi-stage pipelines, file descriptor redirection, quoting, variable expansion, and globbing. A per-command arena holds tokens and syntax trees. Job control uses process groups and terminal foreground handoff, with suspend, <code>jobs</code>, <code>bg</code>, <code>fg</code>, and interrupt behavior verified in a pseudo-terminal.</p>
+            <p>A POSIX-style shell in C11 with multi-stage pipelines, file descriptor redirection, quoting, variable expansion, and globbing. A per-command arena holds tokens and syntax trees. Job control uses process groups and terminal foreground handoff. Automated pseudo-terminal tests cover suspending jobs, <code>jobs</code>, <code>bg</code>, <code>fg</code>, and interrupting foreground pipelines. The tests pass with ASan and UBSan in GitHub Actions.</p>
             <div class="tags">
               <span>C11</span><span>POSIX</span><span>Pipelines &amp; FDs</span><span>Job Control</span><span>Arena Allocator</span><span>ASan/UBSan</span>
             </div>
@@ -417,7 +417,8 @@
           </div>
           <ul>
             <li>Built a POSIX-style shell in C11 with multi-stage pipelines, file descriptor redirection, quoting, variable expansion, and globbing. Managed token and syntax tree memory with a per-command arena.</li>
-            <li>Implemented job control with process groups and terminal foreground handoff. Verified suspend, <code>jobs</code>, <code>bg</code>, <code>fg</code>, and interrupt behavior in a pseudo-terminal.</li>
+            <li>Implemented job control with process groups, terminal foreground handoff, and the <code>jobs</code>, <code>bg</code>, and <code>fg</code> built-ins.</li>
+            <li>Automated pseudo-terminal tests for suspending and resuming jobs and interrupting foreground pipelines. The tests pass with ASan and UBSan in GitHub Actions.</li>
           </ul>
         </div>
 
